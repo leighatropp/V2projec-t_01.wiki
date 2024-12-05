@@ -1,7 +1,7 @@
 # API Documentation
 
 ## User Authentication
-- **Description**: Users can create accounts, log in, log out, and maintain session persistence.
+- **Description**: Users can create accounts, log in, log out, and maintain session.
 - **Backend Routes**:
   - `POST /api/session` - Log in
   - `DELETE /api/session` - Log out
