@@ -14,5 +14,5 @@ Brief overview of your project.
 - **Backend**: Node.js, Express, Sequelize, PostgreSQL
 - **Frontend**: React, Redux, HTML, CSS
 - **Authentication**: JWT (JSON Web Token)
-- **Hosting**: Heroku (Backend)
+- **Hosting**:  (Backend)
 
