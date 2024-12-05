@@ -2,7 +2,7 @@ Welcome to the V2projec-t_01 wiki!
 
 # Project Overview
 ## Introduction
-AirBNB.
+AirBNB website.
 
 ## Key Features
 - User Authentication (Sign-up, Log-in, Log-out)
